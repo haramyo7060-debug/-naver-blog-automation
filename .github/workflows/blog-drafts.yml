@@ -1,8 +1,6 @@
-name: Blog drafts
+name: Blog drafts (manual only — API integration paused)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 22 * * *"
 permissions:
   contents: write
 jobs:
